@@ -4,6 +4,7 @@
 A: Hashtagsbattle is a Web App which displays some analytics, such as hourly trending hashtags, daily hashtags, worldwide activity... based on Twitter and in Real-Time. Inspired by the awesome [One Million Tweet Map](https://onemilliontweetmap.com).
 
 **Q: How it works?**
+
 A: 
 
 - First of, there's a tweets listener built with [Tweepy](https://tweepy.readthedocs.io) which retrieves tweets sent back by the Twitter API. It does some basic cleaning and filtering before publishing them to a [Pub/Sub](https://cloud.google.com/pubsub/docs/overview) topic. The listener is running on an [Google App Engine](https://cloud.google.com/appengine/) instance. 
