@@ -1,6 +1,7 @@
 # Q/A
 
 **Q: What's this?**
+
 A: Hashtagsbattle is a Web App which displays some analytics, such as hourly trending hashtags, daily hashtags, worldwide activity... based on Twitter and in Real-Time. Inspired by the awesome [One Million Tweet Map](https://onemilliontweetmap.com).
 
 **Q: How it works?**
