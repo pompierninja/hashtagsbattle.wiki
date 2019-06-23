@@ -22,3 +22,9 @@ As you can see, this is fully managed by Google Cloud Platform.
 
 ![GCPimplementation](https://camo.githubusercontent.com/112f0a46af60d9d806198e82ae58dde2ce145081/68747470733a2f2f692e696d6775722e636f6d2f4f4d7744307a592e706e67)
 
+
+# Installation
+
+> Work in progress.
+
+The application is made of 4 components. Almost each component is [Dockerized](https://www.docker.com/) and has it's own CI/CD pipeline using [Cloud Build](https://cloud.google.com/cloud-build). 
